@@ -1,4 +1,4 @@
-Prerequisites:
+# Prerequisites:
 
 # 1. Create an Aqua enforcer group
 # 2. Deploy an Aqua enforcer on the node
