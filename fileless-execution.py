@@ -1,3 +1,11 @@
+Prerequisites:
+
+# 1. Create an Aqua enforcer group
+# 2. Deploy an Aqua enforcer on the node
+# 3. Create a runtime policy - Blockfiless exec
+# 4. kubectl run aqua-fileless-test --image=python:3.12-slim --command -- sleep infinity
+# 5. kubectl exec -it aqua-fileless-test -- /bin/bash
+
 # Execute the following python code inside a container after setting the 
 
 import ctypes, os
